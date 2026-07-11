@@ -25,19 +25,17 @@ export interface ApiErrorResponse{
     status?: string,
 }
 
-export interface product{
-    id: number;
+
+export interface productResponse{
     name: string;
-    description: string;
     category: string;
     price: number;
     stock: number;
-    imageUrl: string;
     availability: "DISPONIBLE" | "AGOTADO" | "PRÓXIMAMENTE"
 }
 
 export interface ProductResponse{
-    content: product[]
+    content: productResponse[]
     size: number;
     page: number;
 }
